@@ -197,3 +197,7 @@ testSatSet/
 ## Lisensi
 
 Proyek ini dilisensikan di bawah [GNU General Public License v3.0](LICENSE).
+
+## Kontak & Konsultasi
+email : akzhapro31@gmail.com
+telegram : @akzha31
